@@ -1,0 +1,52 @@
+{
+  "name": "@jimmyflatting/montrose-mc",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./index.js",
+  "description": "Unofficial DeepSeek Harness plugin for the official Montrose MCP server.",
+  "license": "MIT",
+  "author": "Jimmy Flatting",
+  "homepage": "https://github.com/jimmyflatting/dsh-montrose-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jimmyflatting/dsh-montrose-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jimmyflatting/dsh-montrose-mcp/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "mcp",
+    "montrose",
+    "oauth"
+  ],
+  "engines": {
+    "node": ">=20.3",
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "oauth.js",
+    "proxy.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

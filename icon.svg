@@ -1,0 +1,11 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- A portfolio ring opening toward an agent connection, drawn in the shared DSH blue/teal palette. -->
+  <path d="M20.25 26.23A9.5 9.5 0 1 1 20.25 9.77L17.9 13.84A4.8 4.8 0 1 0 17.9 22.16Z" fill="url(#montrose-ring)" />
+  <path d="M21 18h7.5m-3-3 3 3-3 3" stroke="#45D9E7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <defs>
+    <linearGradient id="montrose-ring" x1="8" y1="9" x2="23" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7EB8EA" />
+      <stop offset="1" stop-color="#6174CE" />
+    </linearGradient>
+  </defs>
+</svg>

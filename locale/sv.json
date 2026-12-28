@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Montrose MCP (inofficiell)",
+    "description": "Inofficiellt community-plugin, inte anslutet till eller godkänt av Montrose. Kopplar ett Montrose-konto via Montroses officiella OAuth-baserade MCP-server. Efter installationen slutför du BankID-inloggningen i webbläsaren; be agenten använda montrose_connection om fönstret inte öppnades. Montrose-verktygen visas sedan som mcp__montrose__*. Lagrade token förnyas automatiskt och sparas i DSH:s credential-lager. Åtkomsten styrs av MCP-inställningen i Montroses profilsida och löper ut efter den period Montrose anger. disconnect via montrose_connection avslutar den lokala anslutningen men återkallar inte åtkomsten i Montrose."
+  }
+}

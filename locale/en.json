@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Montrose MCP (unofficial)",
+    "description": "Unofficial community plugin, not affiliated with or endorsed by Montrose. Connects a Montrose account through Montrose's official OAuth MCP server. After installation, finish the BankID sign-in in the browser; ask the agent to use montrose_connection if the window did not open. Montrose tools then appear as mcp__montrose__*. Stored tokens refresh automatically and live in DSH's credential store. Access follows the MCP toggle in Montrose's profile settings and expires after the period Montrose sets. Disconnecting with montrose_connection ends the local connection but does not revoke access in Montrose."
+  }
+}
