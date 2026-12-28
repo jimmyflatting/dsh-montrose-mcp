@@ -23,7 +23,7 @@ It:
 - A browser for BankID sign-in.
 - `pnpm` on `PATH` for DSH's plugin installer.
 
-The plugin is pure JavaScript and requires no build step. The package name is `@jimmyflatting/montrose-mc`; it is not published to npm yet, so install from GitHub.
+The plugin is pure JavaScript and requires no build step. The package name is `@jimmyflatting/montrose-mcp`; it is not published to npm yet, so install from GitHub.
 
 ## Install
 
